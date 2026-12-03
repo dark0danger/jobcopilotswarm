@@ -1,0 +1,4 @@
+ML Engineer at Northwind Labs
+
+We need someone to ship models to production.
+Requirements: Python, PyTorch, FastAPI, Docker, Kubernetes, Git, Linux, RAG, PostgreSQL, SQL.

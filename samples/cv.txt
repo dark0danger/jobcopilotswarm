@@ -1,0 +1,5 @@
+Amira Hassan
+Machine learning engineer, 4 years.
+
+Skills: Python, PyTorch, OpenCV, Git, Linux, PostgreSQL, FastAPI, RAG, LangChain.
+Built a document search service with RAG and FastAPI. Trained image models with PyTorch and OpenCV.

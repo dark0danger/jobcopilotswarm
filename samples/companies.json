@@ -1,0 +1,7 @@
+{
+  "northwind labs": {
+    "about": "Mid-size company that ships computer vision and search models to logistics customers.",
+    "stack": ["python", "pytorch", "fastapi", "kubernetes"],
+    "interview": "Two technical rounds, one system design on model serving, one culture round."
+  }
+}
